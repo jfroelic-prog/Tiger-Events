@@ -1,5 +1,5 @@
 {
-  "updated": "Fri 10:31 PM",
+  "updated": "Wed 2:29 AM",
   "events": [
     {
       "title": "Boys Basketball vs. Alexandria Area",
@@ -48,6 +48,14 @@
       "location": "Gym",
       "date": "2026-12-12",
       "time": "11:15"
+    },
+    {
+      "title": "Girls Basketball vs. Willmar",
+      "opponent": "Willmar",
+      "us": "crush",
+      "location": "Tech Gym Main Court",
+      "date": "2026-12-15",
+      "time": "19:15"
     }
   ]
 }

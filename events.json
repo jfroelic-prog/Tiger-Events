@@ -1,5 +1,5 @@
 {
-  "updated": "Wed 2:29 AM",
+  "updated": "Thu 7:06 AM",
   "events": [
     {
       "title": "Boys Basketball vs. Alexandria Area",
@@ -55,6 +55,14 @@
       "us": "crush",
       "location": "Tech Gym Main Court",
       "date": "2026-12-15",
+      "time": "19:15"
+    },
+    {
+      "title": "Girls Basketball vs. Upsala",
+      "opponent": "Upsala",
+      "us": "crush",
+      "location": "St. Cloud Apollo High School Gym",
+      "date": "2026-12-17",
       "time": "19:15"
     }
   ]

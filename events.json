@@ -1,22 +1,6 @@
 {
-  "updated": "Thu 7:06 AM",
+  "updated": "Fri 2:43 AM",
   "events": [
-    {
-      "title": "Boys Basketball vs. Alexandria Area",
-      "opponent": "Alexandria Area",
-      "us": "tech",
-      "location": "Gym Gym-Center Court",
-      "date": "2026-12-03",
-      "time": "19:15"
-    },
-    {
-      "title": "Girls Basketball vs. Sauk Rapids-Rice",
-      "opponent": "Sauk Rapids-Rice",
-      "us": "crush",
-      "location": "St. Cloud Apollo High School Gym",
-      "date": "2026-12-03",
-      "time": "19:15"
-    },
     {
       "title": "Dance \u2014 CLC Dance Team",
       "opponent": "",
@@ -63,6 +47,14 @@
       "us": "crush",
       "location": "St. Cloud Apollo High School Gym",
       "date": "2026-12-17",
+      "time": "19:15"
+    },
+    {
+      "title": "Girls Basketball vs. Detroit Lakes",
+      "opponent": "Detroit Lakes",
+      "us": "crush",
+      "location": "St. Cloud Apollo High School Gym",
+      "date": "2026-12-18",
       "time": "19:15"
     }
   ]

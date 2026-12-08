@@ -1,5 +1,5 @@
 {
-  "updated": "Sat 9:41 PM",
+  "updated": "Mon 6:20 PM",
   "events": [
     {
       "title": "Boys Basketball vs. Sartell",
@@ -39,6 +39,14 @@
       "us": "crush",
       "location": "St. Cloud Apollo High School Gym",
       "date": "2026-12-18",
+      "time": "19:15"
+    },
+    {
+      "title": "Boys Basketball vs. St. Cloud Apollo",
+      "opponent": "St. Cloud Apollo",
+      "us": "tech",
+      "location": "Gym Gym-Center Court",
+      "date": "2026-12-22",
       "time": "19:15"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated": "Sat 8:34 PM",
+  "updated": "Tue 2:17 AM",
   "events": [
     {
       "title": "Girls Basketball vs. Willmar",
@@ -32,6 +32,14 @@
       "location": "Gym Gym-Center Court",
       "date": "2026-12-22",
       "time": "19:15"
+    },
+    {
+      "title": "Girls Basketball vs. Irondale",
+      "opponent": "Irondale",
+      "us": "crush",
+      "location": "St. Cloud Apollo High School Gym",
+      "date": "2026-12-29",
+      "time": "12:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "Fri 7:54 PM",
+  "updated": "Mon 9:42 PM",
   "events": [
     {
       "title": "Boys Basketball vs. St. Cloud Apollo",
@@ -16,6 +16,14 @@
       "location": "St. Cloud Apollo High School Gym",
       "date": "2026-12-29",
       "time": "16:45"
+    },
+    {
+      "title": "Boys Basketball vs. Becker",
+      "opponent": "Becker",
+      "us": "tech",
+      "location": "Tech Gym Main Court",
+      "date": "2027-01-05",
+      "time": "19:15"
     }
   ]
 }

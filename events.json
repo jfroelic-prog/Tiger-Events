@@ -1,5 +1,5 @@
 {
-  "updated": "Wed 11:43 AM",
+  "updated": "Thu 11:33 AM",
   "events": [
     {
       "title": "Girls Basketball vs. Irondale",
@@ -16,6 +16,14 @@
       "location": "Tech Gym Main Court",
       "date": "2027-01-05",
       "time": "19:15"
+    },
+    {
+      "title": "Boys Swimming and Diving vs. Willmar",
+      "opponent": "Willmar",
+      "us": "crush",
+      "location": "B107 - Pool",
+      "date": "2027-01-07",
+      "time": "18:00"
     }
   ]
 }

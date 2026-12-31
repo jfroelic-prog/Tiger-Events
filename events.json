@@ -1,5 +1,5 @@
 {
-  "updated": "Tue 6:05 PM",
+  "updated": "Wed 6:20 PM",
   "events": [
     {
       "title": "Boys Basketball vs. Becker",
@@ -24,6 +24,14 @@
       "location": "Gym",
       "date": "2027-01-09",
       "time": "09:00"
+    },
+    {
+      "title": "Girls Basketball vs. Fergus Falls",
+      "opponent": "Fergus Falls",
+      "us": "crush",
+      "location": "Tech Gym Main Court",
+      "date": "2027-01-14",
+      "time": "19:15"
     }
   ]
 }

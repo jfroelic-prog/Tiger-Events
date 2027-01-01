@@ -1,5 +1,5 @@
 {
-  "updated": "Wed 6:20 PM",
+  "updated": "Fri 12:44 PM",
   "events": [
     {
       "title": "Boys Basketball vs. Becker",
@@ -31,6 +31,14 @@
       "us": "crush",
       "location": "Tech Gym Main Court",
       "date": "2027-01-14",
+      "time": "19:15"
+    },
+    {
+      "title": "Boys Basketball vs. Brainerd",
+      "opponent": "Brainerd",
+      "us": "tech",
+      "location": "Gym Gym-Center Court",
+      "date": "2027-01-15",
       "time": "19:15"
     }
   ]
